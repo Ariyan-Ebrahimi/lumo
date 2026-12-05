@@ -1,0 +1,24 @@
+<!-- The Lumo mark (same paths as LumoMark in Components.kt): ring of light, spark, play button. 108dp adaptive canvas. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:pathData="M77.18,47.79 A24,24 0 1 1 60.21,30.82"
+        android:strokeWidth="7"
+        android:strokeLineCap="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient android:type="linear" android:startX="30" android:startY="30" android:endX="78" android:endY="78"
+                android:startColor="#FFE08A" android:endColor="#E5A419" />
+        </aapt:attr>
+    </path>
+    <path android:pathData="M49,42.3 L65,52.3 Q67.5,54 65,55.7 L49,65.7 Q46,67.5 46,64 L46,44 Q46,40.5 49,42.3 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="30" android:startY="30" android:endX="78" android:endY="78"
+                android:startColor="#FFE08A" android:endColor="#E5A419" />
+        </aapt:attr>
+    </path>
+    <path android:fillColor="#FFF1C4" android:pathData="M71,29 Q72,36 79,37 Q72,38 71,45 Q70,38 63,37 Q70,36 71,29 Z" />
+</vector>

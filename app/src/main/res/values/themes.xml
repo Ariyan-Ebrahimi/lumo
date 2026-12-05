@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.Lumo" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/canvas</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+    <color name="canvas">#070B14</color>
+    <color name="ic_background">#0D1322</color>
+</resources>

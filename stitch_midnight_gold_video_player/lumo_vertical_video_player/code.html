@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@600;700&amp;family=Roboto+Flex:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100%;margin:0;padding:0;background-color:#0d1322;}body{overscroll-behavior-y:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-surface": "#dde2f7", "surface-container-highest": "#2f3445", "error": "#ffb4ab", "on-surface-variant": "#d4c4ae", "surface": "#0d1322", "on-error": "#690005", "on-tertiary-fixed-variant": "#5f4100", "tertiary-fixed-dim": "#ffba33", "surface-tint": "#fbbc36", "on-error-container": "#ffdad6", "tertiary": "#ffd798", "on-secondary": "#3f2e00", "surface-container": "#191f2f", "inverse-surface": "#dde2f7", "primary-fixed": "#ffdea6", "background": "#0d1322", "surface-container-lowest": "#080e1d", "on-secondary-fixed-variant": "#5a4300", "on-background": "#dde2f7", "on-tertiary": "#422c00", "secondary-fixed": "#ffdf9a", "secondary-fixed-dim": "#f5bf2d", "inverse-primary": "#7c5800", "on-primary": "#412d00", "outline": "#9c8f7a", "surface-dim": "#0d1322", "on-tertiary-container": "#6a4900", "on-secondary-container": "#4f3a00", "on-secondary-fixed": "#251a00", "primary-fixed-dim": "#fbbc36", "inverse-on-surface": "#2a3040", "surface-variant": "#2f3445", "surface-container-low": "#151b2b", "surface-container-high": "#242a3a", "surface-bright": "#333949", "on-primary-container": "#684a00", "tertiary-container": "#f9b52e", "secondary-container": "#d3a100", "on-primary-fixed": "#271900", "tertiary-fixed": "#ffdeab", "outline-variant": "#504534", "primary": "#ffd893", "error-container": "#93000a", "on-primary-fixed-variant": "#5e4200", "on-tertiary-fixed": "#271900", "secondary": "#f5bf2d", "primary-container": "#f5b731" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "gutter": "1rem", "gutter-desktop": "2rem", "space-md": "1rem", "space-xs": "0.25rem", "margin": "1rem", "space-lg": "1.5rem", "margin-desktop": "3rem", "space-xl": "2rem", "margin-tablet": "2rem", "space-sm": "0.5rem", "gutter-tablet": "1.5rem", "space-2xl": "3rem" }, "fontFamily": { "label-md": ["Roboto Flex"], "display-lg": ["Inter"], "label-sm": ["Roboto Flex"], "headline-sm": ["Inter"], "label-lg": ["Roboto Flex"], "body-lg": ["Roboto Flex"], "body-md": ["Roboto Flex"], "code-timecode": ["Roboto Flex"], "headline-lg": ["Inter"], "headline-md": ["Inter"], "body-sm": ["Roboto Flex"] }, "fontSize": { "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }], "display-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "600" }], "headline-sm": ["18px", { "lineHeight": "24px", "fontWeight": "600" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "code-timecode": ["13px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "500" }], "headline-lg": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "headline-md": ["22px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface font-body-md text-body-md flex flex-col min-h-screen antialiased"><header class="fixed top-0 w-full z-50 bg-surface/85 backdrop-blur-xl pt-safe shadow-[0_1px_8px_rgba(0,0,0,0.2)]"><div class="h-16 px-gutter flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0 flex-1"><img alt="LUMO Logo" class="h-8 w-auto object-contain flex-shrink-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCbYUdwG-5at5-ao_sEopQhQZLhxjxQsw4t-QDgVTmr6O7-wkmM0Z4QoXD3BNyir1VqNsl5ehp0JCh6Hc-xLrjmRrYxx5HhW5Oe4jRFser3B100qNEiI53-mtU1BD2NuSBHwV8hwAbec9UrqQgIhSjla4GCo0VGE0u9DC1jrh6NlqbpUdQxU3wVPjQD7uHekFnbh_ZTjcp90cBMJhxvsa9xBgksWURsimyfyxtVx0Nx"/><div class="flex flex-col truncate"><span class="font-headline-sm text-headline-sm text-primary leading-tight tracking-tight">LUMO</span><span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest truncate">Now Playing</span></div></div><div class="flex items-center gap-space-xs flex-shrink-0"><button aria-label="Cast Screen" class="w-11 h-11 flex items-center justify-center text-on-surface-variant hover:text-secondary active:scale-95 transition-all"><span class="material-symbols-outlined">cast</span></button><button aria-label="Search Media" class="w-11 h-11 flex items-center justify-center text-on-surface-variant hover:text-secondary active:scale-95 transition-all"><span class="material-symbols-outlined">search</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center ml-space-xs shadow-[0_0_12px_rgba(245,183,49,0.3)]"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-20 bg-surface"><div class="flex flex-col w-full text-on-surface select-none">
+<!-- Dynamic Ambient Glow Backing -->
+<div class="relative w-full max-w-md mx-auto min-h-[calc(100vh-9rem)] flex flex-col justify-between overflow-hidden rounded-xl bg-surface-container-lowest shadow-2xl">
+<!-- 9:16 Video Canvas Stage -->
+<div class="absolute inset-0 z-0 overflow-hidden">
+<!-- Simulated High-Fidelity 9:16 Cinematic Video Feed -->
+<img class="w-full h-full object-cover object-center scale-105 transition-transform duration-700 ease-out" data-alt="Stunning 9:16 vertical 4K HDR cinematic footage of the misty Italian Dolomites peaks at golden hour with dramatic sun flare, jagged limestone cliffs, and amber atmospheric haze glowing against deep navy mountain shadows." id="videoCanvas" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAF3jYusyOJxbixVfnz6NXolOCUorRSrcwA6QpRYe_dHCFo0YBaWc85uum3QMa2sCsAm0Mjap1NGqZE_VxnMSlHiLdroEVpzVxxDH1bklVNaDhGf-gLfi9SxsOcYaqvBLf42TbpsBtj1DeDVc5xa_vAOcd6WLD9F6ojqmAS5soOZJz-tHhz-1od4QPpdFrtRwU4OqLJghGCw_RKG-LaIX4sv-KHM5YIsgqlgY8oJP2k"/>
+<!-- Film Grain & Tone Gradients -->
+<div class="absolute inset-0 bg-gradient-to-b from-surface-container-lowest/90 via-surface-container-lowest/20 to-surface-container-lowest/95 pointer-events-none"></div>
+<div class="absolute inset-0 bg-radial from-transparent via-transparent to-surface-container-lowest/60 pointer-events-none"></div>
+</div>
+<!-- Top Overlay Chrome: Metadata & Quick Actions -->
+<div class="relative z-20 w-full p-space-md flex flex-col gap-space-xs bg-gradient-to-b from-surface-container-lowest/80 to-transparent">
+<div class="flex items-center justify-between gap-space-sm">
+<!-- Return & Title Block -->
+<div class="flex items-center gap-space-sm min-w-0">
+<button class="w-10 h-10 rounded-full bg-surface-container/60 backdrop-blur-md flex items-center justify-center text-on-surface hover:text-secondary active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-[20px]">arrow_back</span>
+</button>
+<div class="flex flex-col min-w-0">
+<h1 class="font-headline-sm text-headline-sm text-on-surface truncate leading-tight flex items-center gap-space-xs">
+              Vertical Horizon • Dolomites
+              <span class="w-2 h-2 rounded-full bg-secondary shadow-[0_0_8px_rgba(245,183,49,0.8)] inline-block"></span>
+</h1>
+<div class="flex items-center gap-space-xs mt-0.5">
+<span class="bg-primary/15 text-primary text-label-sm font-label-sm px-1.5 py-0.5 rounded-full uppercase tracking-wider">4K 60fps HDR</span>
+<span class="bg-surface-container-high/80 text-on-surface-variant text-label-sm font-label-sm px-1.5 py-0.5 rounded-full">HW+ Decoder</span>
+<span class="bg-surface-container-high/80 text-secondary text-label-sm font-code-timecode px-1.5 py-0.5 rounded-full">9:16</span>
+</div>
+</div>
+</div>
+<!-- Upper Control Pod -->
+<div class="flex items-center gap-space-xs flex-shrink-0">
+<!-- Rotate to Landscape -->
+<button class="w-9 h-9 rounded-full bg-surface-container/60 backdrop-blur-md flex items-center justify-center text-secondary hover:bg-surface-container transition-all" id="rotateBtn" title="Lock Landscape">
+<span class="material-symbols-outlined text-[19px]">screen_rotation</span>
+</button>
+<!-- Cast Stream -->
+<button class="w-9 h-9 rounded-full bg-surface-container/60 backdrop-blur-md flex items-center justify-center text-on-surface-variant hover:text-secondary active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[19px]">cast_connected</span>
+</button>
+<!-- Context Menu -->
+<button class="w-9 h-9 rounded-full bg-surface-container/60 backdrop-blur-md flex items-center justify-center text-on-surface-variant hover:text-secondary active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[19px]">more_vert</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Center Interactive Stage: Dual Swipe HUD & Ripple Transport Controls -->
+<div class="relative z-10 w-full flex-1 flex items-center justify-between px-space-md py-space-lg">
+<!-- Left Gesture Gauge: Brightness HUD -->
+<div class="flex flex-col items-center gap-space-xs bg-surface-container-lowest/60 backdrop-blur-md py-space-sm px-space-xs rounded-full">
+<span class="material-symbols-outlined text-secondary text-[16px]">brightness_high</span>
+<div class="w-1.5 h-24 bg-surface-container-highest rounded-full overflow-hidden flex flex-col justify-end">
+<div class="w-full bg-gradient-to-t from-primary-container to-secondary rounded-full h-[75%] transition-all duration-300" id="brightnessBar"></div>
+</div>
+<span class="font-code-timecode text-label-sm text-on-surface-variant">75%</span>
+</div>
+<!-- Center Playback Cluster with Solar Luminescence -->
+<div class="flex items-center justify-center gap-space-md">
+<!-- 10s Rewind with Feedback -->
+<button aria-label="Seek back 10 seconds" class="group flex flex-col items-center justify-center w-12 h-12 rounded-full bg-surface-container-high/40 backdrop-blur-md text-on-surface active:scale-90 hover:bg-surface-container-high/70 transition-all" id="rewindBtn">
+<span class="material-symbols-outlined text-[24px] group-hover:-rotate-12 transition-transform">replay_10</span>
+<span class="text-[9px] font-label-sm text-on-surface-variant -mt-1 tracking-tight">-10s</span>
+</button>
+<!-- Master Floating Solar Play/Pause FAB -->
+<div class="relative flex items-center justify-center">
+<!-- Ambient Golden Pulse Ring -->
+<div class="absolute inset-0 rounded-full bg-secondary/20 blur-md animate-ping pointer-events-none scale-110"></div>
+<button aria-label="Toggle Playback" class="relative w-16 h-16 rounded-full bg-gradient-to-tr from-secondary-container via-primary-container to-primary flex items-center justify-center text-on-primary shadow-[0_0_24px_rgba(245,183,49,0.45)] hover:shadow-[0_0_32px_rgba(245,183,49,0.7)] active:scale-95 transition-all" id="masterPlayBtn">
+<span class="material-symbols-outlined text-[36px]" id="playIcon" style="font-variation-settings: 'FILL' 1;">pause</span>
+</button>
+</div>
+<!-- 10s Forward with Feedback -->
+<button aria-label="Seek forward 10 seconds" class="group flex flex-col items-center justify-center w-12 h-12 rounded-full bg-surface-container-high/40 backdrop-blur-md text-on-surface active:scale-90 hover:bg-surface-container-high/70 transition-all" id="forwardBtn">
+<span class="material-symbols-outlined text-[24px] group-hover:rotate-12 transition-transform">forward_10</span>
+<span class="text-[9px] font-label-sm text-on-surface-variant -mt-1 tracking-tight">+10s</span>
+</button>
+</div>
+<!-- Right Gesture Gauge: Volume Level HUD -->
+<div class="flex flex-col items-center gap-space-xs bg-surface-container-lowest/60 backdrop-blur-md py-space-sm px-space-xs rounded-full">
+<span class="material-symbols-outlined text-secondary text-[16px]">volume_up</span>
+<div class="w-1.5 h-24 bg-surface-container-highest rounded-full overflow-hidden flex flex-col justify-end">
+<div class="w-full bg-gradient-to-t from-primary-container to-secondary rounded-full h-[85%] transition-all duration-300" id="volumeBar"></div>
+</div>
+<span class="font-code-timecode text-label-sm text-on-surface-variant">85%</span>
+</div>
+</div>
+<!-- Bottom Controls Deck & Timeline Scrubbing -->
+<div class="relative z-20 w-full p-space-md pt-0 flex flex-col gap-space-sm bg-gradient-to-t from-surface-container-lowest/95 via-surface-container-lowest/70 to-transparent">
+<!-- Video Chapter Marker & Scrubber -->
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between text-label-sm font-code-timecode">
+<div class="flex items-center gap-space-xs">
+<span class="text-secondary font-semibold" id="timeCurrent">00:42</span>
+<span class="text-outline-variant">•</span>
+<span class="text-on-surface-variant">Cadore Pinnacle Ascent</span>
+</div>
+<span class="text-on-surface-variant" id="timeTotal">02:15</span>
+</div>
+<!-- Custom Tactile Track Scrubber -->
+<div class="relative w-full py-2 cursor-pointer flex items-center group" id="scrubberTrackContainer">
+<!-- Background Base Track -->
+<div class="w-full h-1.5 bg-surface-container-high rounded-full overflow-hidden relative">
+<!-- Cached/Buffered Stream Segment -->
+<div class="absolute left-0 top-0 bottom-0 w-[65%] bg-surface-container-highest rounded-full"></div>
+<!-- Active Playhead Fill -->
+<div class="absolute left-0 top-0 bottom-0 w-[31%] bg-gradient-to-r from-primary via-secondary to-primary-container rounded-full" id="scrubProgress"></div>
+</div>
+<!-- Scrub Thumb with Solar Glow -->
+<div class="absolute left-[31%] -translate-x-1/2 w-3.5 h-3.5 bg-secondary rounded-full shadow-[0_0_12px_rgba(245,183,49,0.7)] group-hover:scale-125 transition-transform flex items-center justify-center" id="scrubThumb">
+<div class="w-1.5 h-1.5 bg-surface-container-lowest rounded-full"></div>
+</div>
+</div>
+</div>
+<!-- Quick-Action Control Pills Strip -->
+<div class="flex items-center justify-between gap-space-xs overflow-x-auto py-1 no-scrollbar">
+<!-- Playback Rate Selector -->
+<button class="flex items-center gap-1 px-3 py-1.5 rounded-full bg-surface-container/70 backdrop-blur-md text-on-surface hover:bg-surface-container text-label-sm font-label-sm active:scale-95 transition-all" id="speedPill">
+<span class="text-secondary font-semibold">1.0x</span>
+<span class="material-symbols-outlined text-[14px] text-on-surface-variant">speed</span>
+</button>
+<!-- Aspect Fit / 9:16 Scale Toggle -->
+<button class="flex items-center gap-1 px-3 py-1.5 rounded-full bg-surface-container/70 backdrop-blur-md text-on-surface hover:bg-surface-container text-label-sm font-label-sm active:scale-95 transition-all" id="aspectRatioBtn">
+<span class="material-symbols-outlined text-[15px] text-secondary">crop_portrait</span>
+<span>9:16 Fit</span>
+</button>
+<!-- Audio & Subtitles Menu -->
+<button class="flex items-center gap-1 px-3 py-1.5 rounded-full bg-surface-container/70 backdrop-blur-md text-on-surface hover:bg-surface-container text-label-sm font-label-sm active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[15px] text-secondary">closed_caption</span>
+<span>ENG [Dolby]</span>
+</button>
+<!-- Lock UI Toggle -->
+<button class="w-8 h-8 rounded-full bg-surface-container/70 backdrop-blur-md flex items-center justify-center text-on-surface hover:text-secondary active:scale-90 transition-all" id="lockToggleBtn" title="Lock Playback Surface">
+<span class="material-symbols-outlined text-[16px]">lock_open</span>
+</button>
+<!-- Loop Playback Toggle -->
+<button class="w-8 h-8 rounded-full bg-secondary/15 backdrop-blur-md flex items-center justify-center text-secondary active:scale-90 transition-all" id="loopBtn" title="Repeat Clip">
+<span class="material-symbols-outlined text-[16px]">repeat_one</span>
+</button>
+</div>
+<!-- Up Next Playlist Peak Drawer -->
+<div class="mt-1 w-full bg-surface-container/80 backdrop-blur-xl rounded-xl p-space-sm flex items-center justify-between cursor-pointer active:scale-[0.99] transition-transform shadow-lg">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-10 h-10 rounded-lg overflow-hidden flex-shrink-0 bg-surface-container-highest relative">
+<img class="w-full h-full object-cover" data-alt="Vertical preview frame of Alpine sunrise over Tre Cime peaks with vibrant violet and gold cloud banks in cinematic 9:16 aspect." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHxYAUYILI1D20wrq2utb0hczQa40VKrprb00RTvGoZTM_VYHdT2qZ3NBq1DldZVy6xyeiwPz5we6AupshWzrdv2wXlfFIIHSpsRad9sJ2yAIUWzjWEOH_mXCnWH-QeRUFAi12GPZ3ifFDetSiOWJZcRGfx9SDXAO798p4Y8ErulOdTXI5a3iJmEI8LfDXDRGeGvECAMYHlafp1E6m0jjwHMg69wVVD23xog6KllOC"/>
+<div class="absolute inset-0 bg-secondary/10"></div>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-space-xs">
+<span class="text-label-sm font-label-sm text-secondary uppercase tracking-wider">Up Next</span>
+<span class="text-[10px] text-on-surface-variant font-code-timecode">• 01:45</span>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface truncate font-medium">Tre Cime di Lavaredo • Sunrise Drone</p>
+</div>
+</div>
+<div class="flex items-center gap-space-xs pl-space-xs">
+<span class="bg-surface-container-high px-2 py-0.5 rounded-full text-label-sm font-label-sm text-on-surface-variant">3 Clips</span>
+<span class="material-symbols-outlined text-secondary text-[20px]">keyboard_arrow_up</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+  (function () {
+    const playBtn = document.getElementById('masterPlayBtn');
+    const playIcon = document.getElementById('playIcon');
+    const scrubProgress = document.getElementById('scrubProgress');
+    const scrubThumb = document.getElementById('scrubThumb');
+    const timeCurrent = document.getElementById('timeCurrent');
+    const trackContainer = document.getElementById('scrubberTrackContainer');
+    const rewindBtn = document.getElementById('rewindBtn');
+    const forwardBtn = document.getElementById('forwardBtn');
+    const speedPill = document.getElementById('speedPill');
+    const lockBtn = document.getElementById('lockToggleBtn');
+    const aspectBtn = document.getElementById('aspectRatioBtn');
+    const videoCanvas = document.getElementById('videoCanvas');
+
+    let isPlaying = true;
+    let currentSeconds = 42;
+    const totalSeconds = 135; // 02:15
+
+    function formatTime(sec) {
+      const m = Math.floor(sec / 60);
+      const s = Math.floor(sec % 60);
+      return `${m < 10 ? '0' : ''}${m}:${s < 10 ? '0' : ''}${s}`;
+    }
+
+    function updateScrubber() {
+      const pct = Math.min(100, Math.max(0, (currentSeconds / totalSeconds) * 100));
+      scrubProgress.style.width = pct + '%';
+      scrubThumb.style.left = pct + '%';
+      timeCurrent.textContent = formatTime(currentSeconds);
+    }
+
+    playBtn?.addEventListener('click', () => {
+      isPlaying = !isPlaying;
+      playIcon.textContent = isPlaying ? 'pause' : 'play_arrow';
+    });
+
+    rewindBtn?.addEventListener('click', () => {
+      currentSeconds = Math.max(0, currentSeconds - 10);
+      updateScrubber();
+    });
+
+    forwardBtn?.addEventListener('click', () => {
+      currentSeconds = Math.min(totalSeconds, currentSeconds + 10);
+      updateScrubber();
+    });
+
+    trackContainer?.addEventListener('click', (e) => {
+      const rect = trackContainer.getBoundingClientRect();
+      const clickX = e.clientX - rect.left;
+      const ratio = Math.max(0, Math.min(1, clickX / rect.width));
+      currentSeconds = Math.floor(ratio * totalSeconds);
+      updateScrubber();
+    });
+
+    // Speed cycling interaction (1.0x -> 1.25x -> 1.5x -> 2.0x -> 0.75x)
+    const speeds = ['1.0x', '1.25x', '1.5x', '2.0x', '0.5x'];
+    let speedIdx = 0;
+    speedPill?.addEventListener('click', () => {
+      speedIdx = (speedIdx + 1) % speeds.length;
+      speedPill.querySelector('.text-secondary').textContent = speeds[speedIdx];
+    });
+
+    // Aspect Ratio Zoom toggle (Fit 9:16 vs Fill Crop)
+    let isCover = true;
+    aspectBtn?.addEventListener('click', () => {
+      isCover = !isCover;
+      if (isCover) {
+        videoCanvas.classList.remove('object-contain');
+        videoCanvas.classList.add('object-cover');
+        aspectBtn.querySelector('span:nth-child(2)').textContent = '9:16 Fill';
+      } else {
+        videoCanvas.classList.remove('object-cover');
+        videoCanvas.classList.add('object-contain');
+        aspectBtn.querySelector('span:nth-child(2)').textContent = 'Fit Window';
+      }
+    });
+
+    // Lock toggle interaction
+    let isLocked = false;
+    lockBtn?.addEventListener('click', () => {
+      isLocked = !isLocked;
+      const icon = lockBtn.querySelector('span');
+      if (isLocked) {
+        icon.textContent = 'lock';
+        lockBtn.classList.add('text-secondary');
+      } else {
+        icon.textContent = 'lock_open';
+        lockBtn.classList.remove('text-secondary');
+      }
+    });
+  })();
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-1px_12px_rgba(0,0,0,0.3)]" data-active-classes="[&amp;_.nav-pill]:bg-surface-container [&amp;_.nav-pill]:shadow-[0_0_16px_rgba(245,183,49,0.25)] [&amp;_.nav-icon]:text-secondary [&amp;_.nav-label]:text-secondary [&amp;_.nav-label]:font-semibold"><div class="flex items-center justify-around h-20 px-space-sm"><a class="flex flex-col items-center justify-center flex-1 h-full py-space-xs text-on-surface-variant transition-colors group" data-path="videos" href="#"><div class="nav-pill w-16 h-8 rounded-full flex items-center justify-center transition-all"><span class="nav-icon material-symbols-outlined text-[24px] transition-colors">movie</span></div><span class="nav-label font-label-md text-label-md mt-1 transition-colors">Videos</span></a><a class="flex flex-col items-center justify-center flex-1 h-full py-space-xs text-on-surface-variant transition-colors group" data-path="folders" href="#"><div class="nav-pill w-16 h-8 rounded-full flex items-center justify-center transition-all"><span class="nav-icon material-symbols-outlined text-[24px] transition-colors">folder_open</span></div><span class="nav-label font-label-md text-label-md mt-1 transition-colors">Folders</span></a><a class="flex flex-col items-center justify-center flex-1 h-full py-space-xs text-on-surface-variant transition-colors group" data-path="now-playing" href="#"><div class="nav-pill w-16 h-8 rounded-full flex items-center justify-center transition-all"><span class="nav-icon material-symbols-outlined text-[24px] transition-colors">play_circle</span></div><span class="nav-label font-label-md text-label-md mt-1 transition-colors">Player</span></a><a class="flex flex-col items-center justify-center flex-1 h-full py-space-xs text-on-surface-variant transition-colors group" data-path="equalizer-settings" href="#"><div class="nav-pill w-16 h-8 rounded-full flex items-center justify-center transition-all"><span class="nav-icon material-symbols-outlined text-[24px] transition-colors">equalizer</span></div><span class="nav-label font-label-md text-label-md mt-1 transition-colors">Equalizer</span></a></div></nav>
+</body></html>
